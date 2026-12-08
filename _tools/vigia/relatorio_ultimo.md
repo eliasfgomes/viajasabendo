@@ -1,41 +1,35 @@
-# Vigia Viator — 2026-12-01
+# Vigia Viator — 2026-12-08
 
 ## 🔔 ALERTAS
-- DEMANDA SUBINDO: Local Foodie Adventure em Buenos Aires com Sherpa Food Tours (Buenos Aires) +68 avaliações
-- DEMANDA SUBINDO: Intimate Underground Tango Show pela Secreto Tango Society (Buenos Aires) +32 avaliações
-- DEMANDA SUBINDO: Cozinha argentina, degustação de vinhos e carne no Argentine Experience (Buenos Aires) +139 avaliações
-- DEMANDA SUBINDO: Classe de culinária com Empanadas Steak & Flan por Argentine Experience (Buenos Aires) +111 avaliações
-- OFERTA SÓ NO FEED (landing cobra R$ 500.0 — não usar em pauta/Promote): VIP Sunset Experience em Fernando DE Noronha (Fernando de Noronha)
-- OFERTA SÓ NO FEED (landing cobra R$ 711.78 — não usar em pauta/Promote): Fernando de Noronha: Passeio de Barco com Nado e Traslados (Fernando de Noronha)
-- OFERTA SÓ NO FEED (landing cobra R$ 700.0 — não usar em pauta/Promote): Passeio de barco tradicional em Fernando DE Noronha (Fernando de Noronha)
-- OFERTA SÓ NO FEED (landing cobra R$ 653.74 — não usar em pauta/Promote): 7 Horas de Aventura Ilhatour em Fernando de Noronha (Fernando de Noronha)
-- OFERTA SÓ NO FEED (landing cobra R$ 498.09 — não usar em pauta/Promote): Fernando DE Noronha Island Tour Explore o Paraíso (Fernando de Noronha)
-- OFERTA SÓ NO FEED (landing cobra R$ 622.61 — não usar em pauta/Promote): Ilha Tour em Fernando DE Noronha (Fernando de Noronha)
-- QUEDA 20% NA LANDING: Transfer Privado de 4x4 Aeroporto de Jeri Até Jeri ou Jeri a JJD (Jericoacoara) R$ 350.0 -> R$ 280.0 · https://www.viator.com/pt-BR/tours/Jericoacoara/Private-Transfer-to-Jeri-from-Jericoacoara-Airport/d33466-410138P1?mcid=42383&pid=P00312237&medium=api&api_version=2.0
-- OFERTA SÓ NO FEED (landing cobra R$ 280.0 — não usar em pauta/Promote): Transfer Privado de 4x4 Aeroporto de Jeri Até Jeri ou Jeri a JJD (Jericoacoara)
+- DEMANDA SUBINDO: Local Foodie Adventure em Buenos Aires com Sherpa Food Tours (Buenos Aires) +75 avaliações
+- DEMANDA SUBINDO: Intimate Underground Tango Show pela Secreto Tango Society (Buenos Aires) +39 avaliações
+- DEMANDA SUBINDO: City Tour Privado em Buenos Aires com Guia Local (Buenos Aires) +33 avaliações
+- OFERTA SÓ NO FEED (landing cobra R$ 347.98 — não usar em pauta/Promote): Excursão privada às Cataratas do Iguaçu – lado brasileiro (Foz do Iguaçu)
+- OFERTA SÓ NO FEED (landing cobra R$ 379.63 — não usar em pauta/Promote): Excursão privada às Cataratas do Iguaçu, Argentina + região da tríplice fronteira (Foz do Iguaçu)
+- OFERTA SÓ NO FEED (landing cobra R$ 759.31 — não usar em pauta/Promote): Excursão privada às Cataratas do Iguaçu, Brasil e Argentina (Foz do Iguaçu)
 ## Buenos Aires (destId 901) — 20 produtos varridos
-- Local Foodie Adventure em Buenos Aires com Sherpa Food Tours — R$ 506.79 · nota 4.968652 (8581 reviews) · SELOS: FREE_CANCELLATION
-- City Tour Privado em Buenos Aires com Guia Local — R$ 728.87 · nota 4.8718076 (4111 reviews) · SELOS: FREE_CANCELLATION,PRIVATE_TOUR
-- City Tour em Buenos Aires para grupos pequenos — R$ 216.38 · nota 4.7526927 (2414 reviews) · SELOS: FREE_CANCELLATION
-- Intimate Underground Tango Show pela Secreto Tango Society — R$ 484.01 · nota 4.9872613 (1727 reviews) · SELOS: FREE_CANCELLATION,SKIP_THE_LINE
-- Cozinha argentina, degustação de vinhos e carne no Argentine Experience — R$ 563.73 · nota 4.9535565 (1701 reviews) · SELOS: FREE_CANCELLATION
-- Classe de culinária com Empanadas Steak & Flan por Argentine Experience — R$ 370.13 · nota 4.9904337 (1568 reviews) · SELOS: FREE_CANCELLATION
+- Local Foodie Adventure em Buenos Aires com Sherpa Food Tours — R$ 519.0 · nota 4.968923 (8656 reviews) · SELOS: FREE_CANCELLATION
+- City Tour Privado em Buenos Aires com Guia Local — R$ 868.89 · nota 4.872828 (4144 reviews) · SELOS: FREE_CANCELLATION,PRIVATE_TOUR
+- City Tour em Buenos Aires para grupos pequenos — R$ 221.6 · nota 4.751755 (2421 reviews) · SELOS: FREE_CANCELLATION
+- Intimate Underground Tango Show pela Secreto Tango Society — R$ 495.68 · nota 4.98641 (1766 reviews) · SELOS: FREE_CANCELLATION,SKIP_THE_LINE
+- Cozinha argentina, degustação de vinhos e carne no Argentine Experience — R$ 577.32 · nota 4.9538283 (1711 reviews) · SELOS: FREE_CANCELLATION
+- Classe de culinária com Empanadas Steak & Flan por Argentine Experience — R$ 379.05 · nota 4.990548 (1587 reviews) · SELOS: FREE_CANCELLATION
 
 ## Foz do Iguaçu (destId 970) — 20 produtos varridos
-- Excursão de dia inteiro nos dois lados das Cataratas do Iguaçu: brasileiro e argentino — R$ 680.0 · nota 4.774254 (536 reviews) · SELOS: FREE_CANCELLATION,LIKELY_TO_SELL_OUT
-- Pequeno grupo Falls Both Sides -Argentina and Brazil — R$ 224.0 · nota 4.97166 (494 reviews) · SELOS: FREE_CANCELLATION,SPECIAL_OFFER
+- Excursão de dia inteiro nos dois lados das Cataratas do Iguaçu: brasileiro e argentino — R$ 680.0 · nota 4.773655 (539 reviews) · SELOS: FREE_CANCELLATION,LIKELY_TO_SELL_OUT
+- Pequeno grupo Falls Both Sides -Argentina and Brazil — R$ 280.0 · nota 4.971831 (497 reviews) · SELOS: FREE_CANCELLATION
 - Vôo Panorâmico de Helicóptero sobre as Cataratas do Iguaçu — R$ 945.0 · nota 4.5449276 (345 reviews) · SELOS: FREE_CANCELLATION
-- Excursão para o lado argentino das Cataratas do Iguaçu — R$ 239.16 · nota 4.805369 (298 reviews) · SELOS: FREE_CANCELLATION
-- Iguazu Falls: Private day Tour both Brazil & Argentina — R$ 717.48 · nota 4.9908676 (219 reviews) · SELOS: FREE_CANCELLATION,PRIVATE_TOUR
-- Excursão privada: 2 dias para os dois lados das Cataratas do Iguaçu — R$ 1195.8 · nota 4.966292 (178 reviews) · SELOS: FREE_CANCELLATION,PRIVATE_TOUR
+- Excursão para o lado argentino das Cataratas do Iguaçu — R$ 244.92 · nota 4.806667 (300 reviews) · SELOS: FREE_CANCELLATION
+- Iguazu Falls: Private day Tour both Brazil & Argentina — R$ 728.94 · nota 4.9908676 (219 reviews) · SELOS: FREE_CANCELLATION,PRIVATE_TOUR
+- Excursão privada às Cataratas do Iguaçu, Brasil e Argentina — R$ 607.44 · nota 4.8405795 (138 reviews) · SELOS: FREE_CANCELLATION,PRIVATE_TOUR,SPECIAL_OFFER
 
 ## Fernando de Noronha (destId 29719) — 20 produtos varridos
-- Ilha Tour em Fernando de Noronha — R$ 280.0 · nota 4.9527845 (826 reviews) · SELOS: FREE_CANCELLATION
-- Canoa Havaiana em Fernando de Noronha — R$ 280.0 · nota 4.9536786 (367 reviews) · SELOS: FREE_CANCELLATION
+- Ilha Tour em Fernando de Noronha — R$ 280.0 · nota 4.953349 (836 reviews) · SELOS: FREE_CANCELLATION
+- Canoa Havaiana em Fernando de Noronha — R$ 280.0 · nota 4.9539294 (369 reviews) · SELOS: FREE_CANCELLATION
 - CITY TOUR - Ilha Tour Completo em Fernando de Noronha — R$ 249.0 · nota 4.990196 (204 reviews) · SELOS: FREE_CANCELLATION
-- Canoa Aloha va'a F. Noronha. — R$ 200.0 · nota 4.9416666 (120 reviews) · SELOS: FREE_CANCELLATION
-- Baia do Sancho Boat Tour — R$ 518.18 · nota 4.828125 (64 reviews) · SELOS: FREE_CANCELLATION
+- Baia do Sancho Boat Tour — R$ 530.67 · nota 4.830769 (65 reviews) · SELOS: FREE_CANCELLATION
 - Passeio de catamarã com refeição (Entardecer VIP) — R$ 350.0 · nota 4.3125 (32 reviews) · SELOS: FREE_CANCELLATION
+- Canoa Havaiana na Ilha Fernando de Noronha — R$ 250.0 · nota 4.8333335 (30 reviews) · SELOS: FREE_CANCELLATION
 
 ## Jericoacoara (destId 33466) — 20 produtos varridos
 - Tour Litoral Leste de Jericoacoara — R$ 75.0 · nota 4.811111 (270 reviews) · SELOS: FREE_CANCELLATION
